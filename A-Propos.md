@@ -3,7 +3,11 @@
 
 # HISTOIRE 
 
-Skill lab bla bla bla blaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Plusieurs variations de Lorem Ipsum peuvent être trouvées ici ou là, mais la majeure partie d'entre elles a été altérée par l'addition d'humour ou de mots aléatoires qui ne ressemblent pas une seconde à du texte standard. Si vous voulez utiliser un passage du Lorem Ipsum, vous devez être sûr qu'il n'y a rien d'embarrassant caché dans le texte. Tous les générateurs de Lorem Ipsum sur Internet tendent à reproduire le même extrait sans fin, ce qui fait de lipsum.com le seul vrai générateur de Lorem Ipsum. Iil utilise un dictionnaire de plus de 200 mots latins, en combinaison de plusieurs structures de phrases, pour générer un Lorem Ipsum irréprochable. Le Lorem Ipsum ainsi obtenu ne contient aucune répétition, ni ne contient des mots farfelus, ou des touches d'humour.
+La plateforme a été conçue pour offrir aux étudiants un environnement structuré, dynamique et motivant, dédié à l'amélioration de leurs compétences en développement web. Elle vise à créer un espace interactif et engageant, dans lequel chaque étudiant peut accéder à un parcours de formation sur mesure. Ce parcours comprend des leçons, des exercices pratiques, et des projets applicables, tout en permettant un retour immédiat sur les performances de chacun.
+
+En intégrant des fonctionnalités de suivi de progression, la plateforme permet aux étudiants de visualiser clairement leurs réussites, les compétences acquises, et celles restant à développer. Grâce à des indicateurs de progression accessibles, ils peuvent suivre leur évolution de manière claire et efficace, en se fixant des objectifs d'apprentissage concrets et mesurables.
+
+Ainsi, cette plateforme ambitionne de maintenir une forte motivation chez les étudiants, en les soutenant tout au long de leur parcours. Elle leur offre un cadre immersif qui valorise leurs efforts, souligne leurs réussites, et les accompagne dans la construction de leur expertise en développement web.
 
 # DEV TEAM
 
